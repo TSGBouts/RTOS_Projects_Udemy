@@ -1,0 +1,41 @@
+# ---- STM32CubeIDE / Eclipse workspace ----
+.metadata/
+**/.settings/
+*.launch
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ---- Build artifacts (per-project) ----
+**/Debug/
+**/Release/
+**/build/
+**/out/
+# Compiled objects & maps
+*.o
+*.obj
+*.d
+*.a
+*.axf
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.lst
+*.srec
+*.su
+*.gcno
+*.gcda
+*.gch
+
+# ---- OS cruft ----
+.DS_Store
+Thumbs.db
+
+# ---- Workspace-specific files ----
+includePathSettings.xml
